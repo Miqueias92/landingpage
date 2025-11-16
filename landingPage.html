@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desvende o Sucesso - Acesso Imediato</title>
+    <!-- Carrega o Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a fonte Inter como padrão para uma leitura moderna e limpa */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Fundo levemente cinza */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Container Principal da Página -->
+    <div class="min-h-screen flex items-center justify-center p-4">
+        <!-- Card de Vendas Central (Mobile-First e Adaptável) -->
+        <div class="w-full max-w-lg bg-white rounded-xl shadow-2xl p-6 md:p-10 border border-gray-100 transform transition duration-500 hover:shadow-3xl">
+
+            <!-- 1. Título e Subtítulo de Alto Impacto -->
+            <header class="text-center mb-8">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+                    <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">
+                        O Guia Definitivo
+                    </span>
+                    para o Seu Nicho
+                </h1>
+                <p class="mt-3 text-xl text-gray-600 font-light">
+                    Transforme sua vida em 7 dias com nosso método exclusivo e comprovado.
+                </p>
+            </header>
+
+            <!-- 2. Seção de Benefícios Chave (Lista de Vantagens) -->
+            <div class="space-y-4 mb-10">
+                <div class="flex items-start">
+                    <svg class="flex-shrink-0 w-6 h-6 text-indigo-500 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <p class="ml-3 text-lg text-gray-800">
+                        <span class="font-semibold">Simples e Direto:</span> Conteúdo sem enrolação, focado em resultados práticos.
+                    </p>
+                </div>
+                <div class="flex items-start">
+                    <svg class="flex-shrink-0 w-6 h-6 text-indigo-500 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                    <p class="ml-3 text-lg text-gray-800">
+                        <span class="font-semibold">Acesso Imediato:</span> Receba tudo instantaneamente após a compra na Kiwify.
+                    </p>
+                </div>
+                <div class="flex items-start">
+                    <svg class="flex-shrink-0 w-6 h-6 text-indigo-500 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.727A8 8 0 016.343 7.273L7.393 6.223a1 1 0 011.414 0l1.414 1.414a1 1 0 010 1.414l-1.414 1.414a1 1 0 01-1.414 0l-.707-.707a6 6 0 000 8.485l.707.707a1 1 0 010 1.414l-1.414 1.414a1 1 0 01-1.414 0l-1.414-1.414a8 8 0 0111.314-11.314l-1.414-1.414z"></path>
+                    </svg>
+                    <p class="ml-3 text-lg text-gray-800">
+                        <span class="font-semibold">Risco Zero:</span> Garantia incondicional de 7 dias, ou seu dinheiro de volta.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. Chamada para Ação (CTA) - Ponto crucial de redirecionamento para Kiwify -->
+            <a href="#kiwify-link" id="ctaButton" class="block w-full text-center">
+                <button
+                    class="w-full py-4 text-xl font-bold text-white rounded-full transition duration-300 ease-in-out transform hover:scale-[1.02] active:scale-[0.98] focus:outline-none focus:ring-4 focus:ring-indigo-300 shadow-xl"
+                    style="background: linear-gradient(135deg, #4f46e5, #a855f7); box-shadow: 0 10px 20px rgba(79, 70, 229, 0.4);"
+                    onclick="logClick()"
+                >
+                    SIM! Quero Desbloquear Meu Acesso Agora
+                </button>
+            </a>
+
+            <!-- 4. Rodapé e Confiança -->
+            <footer class="mt-8 text-center text-sm text-gray-500">
+                <p>Pagamento processado com segurança pela Kiwify.</p>
+                <p class="mt-2 text-xs">Atenção: Oferta por tempo limitado. O preço pode subir a qualquer momento.</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        // Variáveis globais de ambiente (configuração Firebase/Auth)
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+
+        // FUNÇÃO IMPORTANTE: Redirecionamento para a Kiwify
+        // -----------------------------------------------------------------
+        document.getElementById('ctaButton').href = 'https://seuproduto.kiwify.com.br/checkout'; // Substitua por seu link real!
+        // -----------------------------------------------------------------
+
+        function logClick() {
+            // Aqui você pode adicionar lógica para rastrear o clique do botão (ex: Google Analytics)
+            console.log('Botão de CTA clicado. Redirecionando para Kiwify.');
+        }
+
+        // Adiciona um evento simples de feedback visual ao clique (apenas para simulação em ambientes sem redirecionamento)
+        document.getElementById('ctaButton').addEventListener('click', function(event) {
+            // Em produção, você *não* deve prevenir o default (event.preventDefault()), pois o link deve funcionar.
+            // Para fins de demonstração no Canvas, podemos impedir o link de quebrar o iframe.
+            // Em seu site final, remova a linha abaixo para que o redirecionamento para o Kiwify funcione.
+            // event.preventDefault();
+        });
+    </script>
+</body>
+</html>
